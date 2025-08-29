@@ -1,0 +1,36 @@
+.services
+{
+    max-width: 800px;
+    margin: 40px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.services-grid 
+{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.services-card
+{
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+
+}
+.services-card h2 
+{
+    margin-top: 0;
+}
+.services-card ul
+{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.services-card li
+{
+    margin-bottom: 10px;
+}
